@@ -3,3 +3,6 @@ Daily Management Tool/
 
 # Old local working folder (superseded by the files at repo root) - not for publishing
 CV folder html/
+
+# Private download build: staging copies + script (only downloads/*.enc is published)
+_private_build/
